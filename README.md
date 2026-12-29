@@ -11,7 +11,6 @@ Python + PyMongo (CRUD), скрапінг сайту Quotes to Scrape та ім�
 | `scraper.py` | Завдання 2: скрапінг усіх сторінок цитат і сторінок авторів |
 | `import_data.py` | Імпорт даних із JSON у MongoDB Atlas |
 | `requirements.txt` | Залежності |
-| `tests/test_homework.py` | Модульні тести |
 | `authors.json` | Генерується скрапером |
 | `qoutes.json` | Генерується скрапером; назва за вимогами ДЗ |
 
